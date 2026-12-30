@@ -1,0 +1,32 @@
+{
+ "repo": "17000-infraestructura-de-datos-espaciales-cundinamarca-i-apis-for-agents-by-agentpopulation",
+ "title": "Infraestructura de Datos Espaciales Cundinamarca IDEC (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 17153,
+ "unique_urls": 17153,
+ "services": 1,
+ "formats": {
+  "json": 17153
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 17153
+ },
+ "tested_range": {
+  "min": "2026-12-19",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `Infraestructura de Datos Espaciales Cundinamarca IDEC (ArcGIS Online)` (https://services7.arcgis.com/lsxbLWF2l19Rmhqj); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Infraestructura_de_Datos_Espaciales_Cundinamarca_IDEC_ArcGIS_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 17153
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
